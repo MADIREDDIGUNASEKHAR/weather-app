@@ -21,8 +21,9 @@ export default function WeatherApp() {
   // WEATHER UI STATES
   const [selectedDay, setSelectedDay] = useState(0);
   const [searchText, setSearchText] = useState('');
-  const [cityName, setCityName] = useState('Berlin');
-  const [countryName, setCountryName] = useState('DE');
+const [cityName, setCityName] = useState('Bengaluru');
+const [countryName, setCountryName] = useState('IN');
+
   const [currentDate, setCurrentDate] = useState('');
   const [weatherData, setWeatherData] = useState(null);
   const [dayOptions, setDayOptions] = useState([]);
